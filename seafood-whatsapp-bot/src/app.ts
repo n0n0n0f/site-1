@@ -1,0 +1,1 @@
+console.log("Seafood bot is running");
